@@ -1,12 +1,6 @@
 ## REST & API Design
 
-[REST API Tutorial](http://www.restapitutorial.com/lessons/whatisrest.html)
-* Uniform Interface
-* Stateless
-* Cacheable
-* Client-Server
-* Layered System
-* Code on Demand
+[REST API Tutorial](http://www.restapitutorial.com)
 
 [A Brief Introduction to REST - Stefan Tilkov](https://www.infoq.com/articles/rest-introduction)
 
@@ -35,6 +29,12 @@
 * Pluralization
 
 [Representational State Transfer (REST) - Roy Fielding](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)
+* Uniform Interface
+* Stateless
+* Cacheable
+* Client-Server
+* Layered System
+* Code on Demand
 
 ## Architecture
 

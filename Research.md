@@ -8,6 +8,13 @@
 
 [REST API Design - Resource Modeling - Prakash Subramaniam](https://www.thoughtworks.com/insights/blog/rest-api-design-resource-modeling)
 
+* Resource definition - verbs vs nouns
+* Fine grained vs coarse grained resources
+* Keep business logic on server
+* Reification of abstract concepts
+* REST without PUT, CQRS
+* GitHub example
+ 
 [How to design a REST API](http://blog.octo.com/en/design-a-rest-api/)
 
 [How useful/important is REST HATEOAS (maturity level 3)? - StackOverflow](http://stackoverflow.com/questions/20335967/how-useful-important-is-rest-hateoas-maturity-level-3)

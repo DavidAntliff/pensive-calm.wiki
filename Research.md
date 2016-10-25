@@ -21,6 +21,11 @@
 
 [Thoughts on RESTful API Design - Lessons learnt from designing the Red Hat Enterprise Virtualization API - Geert Jansen](https://restful-api-design.readthedocs.io/en/latest/index.html)
 
+[Resource Naming](http://www.restapitutorial.com/lessons/restfulresourcenaming.html)
+* URI examples
+* Anti-patterns
+* Pluralization
+
 ## Architecture
 
 [Resource-Oriented Client Architecture - A collection of simple recommendations for decent Web application frontends](http://roca-style.org/)

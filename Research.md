@@ -34,6 +34,8 @@
 * Anti-patterns
 * Pluralization
 
+[Representational State Transfer (REST) - Roy Fielding](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)
+
 ## Architecture
 
 [Resource-Oriented Client Architecture - A collection of simple recommendations for decent Web application frontends](http://roca-style.org/)

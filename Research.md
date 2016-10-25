@@ -1,5 +1,13 @@
 ## REST & API Design
 
+[REST API Tutorial](http://www.restapitutorial.com/lessons/whatisrest.html)
+* Uniform Interface
+* Stateless
+* Cacheable
+* Client-Server
+* Layered System
+* Code on Demand
+
 [A Brief Introduction to REST - Stefan Tilkov](https://www.infoq.com/articles/rest-introduction)
 
 [Richardson Maturity Model - Steps toward the glory of REST - Martin Fowler](http://martinfowler.com/articles/richardsonMaturityModel.html)

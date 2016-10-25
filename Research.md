@@ -21,3 +21,9 @@
 ## Documentation
 
 [Top Specification Formats for REST APIs - Kristopher Sandoval](http://nordicapis.com/top-specification-formats-for-rest-apis/)
+
+[REST API Documentation – Part 1 - Yogeshwar Srikrishnan](https://dzone.com/articles/rest-api-documentation-part-1)
+
+[REST API Documentation Part 2 — Swagger, RAML, and Open API - Yogeshwar Srikrishnan](https://dzone.com/articles/rest-api-documentation-part-2-1)
+
+

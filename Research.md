@@ -54,9 +54,7 @@ API Strategy:
 
 ## Security
 
-OAuth2
-
-OpenID Connect
+Use OAuth2 for Authorization, OpenID Connect for Authentication.
 
 
 ## API Documentation

@@ -19,6 +19,8 @@
  
 [How to design a REST API](http://blog.octo.com/en/design-a-rest-api/)
 
+[RESTful API Design - OCTO RefCard](http://blog.octo.com/wp-content/uploads/2014/12/OCTO-Refcard_API_Design_EN_3.0.pdf)
+
 [How useful/important is REST HATEOAS (maturity level 3)? - StackOverflow](http://stackoverflow.com/questions/20335967/how-useful-important-is-rest-hateoas-maturity-level-3)
 
 [Thoughts on RESTful API Design - Lessons learnt from designing the Red Hat Enterprise Virtualization API - Geert Jansen](https://restful-api-design.readthedocs.io/en/latest/index.html)
@@ -40,7 +42,24 @@
 
 [Resource-Oriented Client Architecture - A collection of simple recommendations for decent Web application frontends](http://roca-style.org/)
 
-## Documentation
+API Strategy:
+* Open API
+* Fast, scalable and secure
+* REST, HATEOAS, stateless decoupled microservices, asynchronous patterns
+* simple - good naming, one-way-to-do-something
+* design for clients, not for data
+* target main use cases
+
+## Scalability
+
+## Security
+
+OAuth2
+
+OpenID Connect
+
+
+## API Documentation
 
 [Top Specification Formats for REST APIs - Kristopher Sandoval](http://nordicapis.com/top-specification-formats-for-rest-apis/)
 

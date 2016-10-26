@@ -19,7 +19,7 @@
  
 [How to design a REST API](http://blog.octo.com/en/design-a-rest-api/)
 
-[RESTful API Design - OCTO RefCard](http://blog.octo.com/wp-content/uploads/2014/12/OCTO-Refcard_API_Design_EN_3.0.pdf)
+* [RESTful API Design - OCTO RefCard](http://blog.octo.com/wp-content/uploads/2014/12/OCTO-Refcard_API_Design_EN_3.0.pdf)
 
 [How useful/important is REST HATEOAS (maturity level 3)? - StackOverflow](http://stackoverflow.com/questions/20335967/how-useful-important-is-rest-hateoas-maturity-level-3)
 

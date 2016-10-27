@@ -59,16 +59,5 @@ Use OAuth2 for Authorization, OpenID Connect for Authentication.
 
 ## API Documentation
 
-RAML vs Swagger vs ?
+[[API Documentation]]
 
-Swagger specification now part of OpenAPI.
-
-[Top Specification Formats for REST APIs - Kristopher Sandoval](http://nordicapis.com/top-specification-formats-for-rest-apis/)
-
-[REST API Documentation – Part 1 - Yogeshwar Srikrishnan](https://dzone.com/articles/rest-api-documentation-part-1)
-
-[REST API Documentation Part 2 — Swagger, RAML, and Open API - Yogeshwar Srikrishnan](https://dzone.com/articles/rest-api-documentation-part-2-1)
-
-[RAML vs. Swagger vs. API Blueprint - Mike Stowe](http://www.mikestowe.com/blog/2014/07/raml-vs-swagger-vs-api-blueprint.php)
-
-[API Spec Comparison Tool - Mike Stowe](http://www.mikestowe.com/2014/12/api-spec-comparison-tool.php)

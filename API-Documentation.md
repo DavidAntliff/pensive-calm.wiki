@@ -1,6 +1,3 @@
-
-## API Documentation
-
 [Comparison](http://www.mikestowe.com/blog/2014/07/raml-vs-swagger-vs-api-blueprint.php) | [Comparison Tool](http://www.mikestowe.com/2014/12/api-spec-comparison-tool.php)
 
 [RAML for Developers](http://raml.org/developers)

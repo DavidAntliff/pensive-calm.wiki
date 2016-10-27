@@ -1,6 +1,16 @@
-[Comparison](http://www.mikestowe.com/blog/2014/07/raml-vs-swagger-vs-api-blueprint.php) | [Comparison Tool](http://www.mikestowe.com/2014/12/api-spec-comparison-tool.php)
+[Top Specification Formats for REST APIs - Kristopher Sandoval](http://nordicapis.com/top-specification-formats-for-rest-apis/)
+
+[REST API Documentation – Part 1 - Yogeshwar Srikrishnan](https://dzone.com/articles/rest-api-documentation-part-1)
+
+[REST API Documentation Part 2 — Swagger, RAML, and Open API - Yogeshwar Srikrishnan](https://dzone.com/articles/rest-api-documentation-part-2-1)
+
+[RAML vs. Swagger vs. API Blueprint - Mike Stowe](http://www.mikestowe.com/blog/2014/07/raml-vs-swagger-vs-api-blueprint.php)
+
+[API Spec Comparison Tool - Mike Stowe](http://www.mikestowe.com/2014/12/api-spec-comparison-tool.php)
 
 [RAML for Developers](http://raml.org/developers)
+
+**Swagger** specification now part of OpenAPI.
 
 **RAML** does best with industry backing, website ease-of-use (tie), writing spec, editing tool (tie), ease of getting started, api console. It is younger than than Swagger or API Blueprint.
 

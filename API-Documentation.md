@@ -10,6 +10,8 @@
 
 [RAML for Developers](http://raml.org/developers)
 
+[RAML Notebook demo (GitHub)](https://api-notebook.anypoint.mulesoft.com/examples/github)
+
 **Swagger** specification now part of OpenAPI.
 
 **RAML** does best with industry backing, website ease-of-use (tie), writing spec, editing tool (tie), ease of getting started, api console. It is younger than than Swagger or API Blueprint.
@@ -22,4 +24,4 @@
 
 **Swagger** provides SDK generation, supporting languages such as Go, Java, Groovy, PHP, Clojure.
 
-[RAML Notebook demo (GitHub)](https://api-notebook.anypoint.mulesoft.com/examples/github)
+**RAML** supports automated code generation and test generation.

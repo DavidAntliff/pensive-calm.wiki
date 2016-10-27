@@ -69,4 +69,6 @@ Swagger specification now part of OpenAPI.
 
 [REST API Documentation Part 2 — Swagger, RAML, and Open API - Yogeshwar Srikrishnan](https://dzone.com/articles/rest-api-documentation-part-2-1)
 
+[RAML vs. Swagger vs. API Blueprint - Mike Stowe](http://www.mikestowe.com/blog/2014/07/raml-vs-swagger-vs-api-blueprint.php)
 
+[API Spec Comparison Tool - Mike Stowe](http://www.mikestowe.com/2014/12/api-spec-comparison-tool.php)

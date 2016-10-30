@@ -1,1 +1,1 @@
-[Building a Modern, Scalable Backend: Modernizing Monolithic Applications](https://medium.com/@derrickburns/building-a-modern-scalable-backend-modernizing-monolithic-applications-15fc3b8101fa#.stfv4t1d6)
+[Building a Modern, Scalable Backend: Modernizing Monolithic Applications - Derrick Burns](https://medium.com/@derrickburns/building-a-modern-scalable-backend-modernizing-monolithic-applications-15fc3b8101fa#.stfv4t1d6)

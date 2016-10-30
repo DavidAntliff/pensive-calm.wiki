@@ -5,3 +5,4 @@ Welcome to the pensive-calm wiki!
 
 [[Use Cases]]
 
+[[Case Studies]]

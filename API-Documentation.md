@@ -14,7 +14,7 @@
 
 [RAML 100 Tutorial](http://raml.org/developers/raml-100-tutorial)
 
-[API Design using Blueprint](https://www.ckl.io/blog/api-design-think-first-code-later/)
+[API Design using API Blueprint](https://www.ckl.io/blog/api-design-think-first-code-later/)
 
 **Swagger** specification now part of OpenAPI.
 
